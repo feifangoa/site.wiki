@@ -21,4 +21,4 @@ c)these coding languages evolve over time
 - **h1** means heading 1
 - **p** means paragraph
 10. **indent** allows you to see which line belongs to which
-11. back up codes in my Github (upload file into the code section)
+11. **back up** codes in my Github (upload file into the code section)
