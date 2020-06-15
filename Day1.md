@@ -16,3 +16,4 @@ c)these coding languages evolve over time
 7. **Bracket**
 -make programming easier
 -allows us to make code
+8. **index.html** -default name for a home page
