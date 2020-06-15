@@ -17,5 +17,6 @@ c)these coding languages evolve over time
 -make programming easier
 -allows us to make code
 8. **index.html** -default name for a home page
-9. **HTML Elements: **
-**<h1>** means heading 1; **<p>** means paragraph
+9. **HTML Elements**
+**<h1>** means heading 1
+**<p>** means paragraph
