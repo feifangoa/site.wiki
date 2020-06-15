@@ -7,9 +7,9 @@
 5. Created a **work** folder on desktop - this is where my files go
 (two places for my work - on Github/folder on the desktop named WORK)
 6. **Three languages** (los tres amigos)
-a) =front end web development
-b) web browsers like chrome translate these code languages to visual webpages
-c) these coding languages evolve over time 
+- a)=front end web development
+- b)web browsers like chrome translate these code languages to visual webpages
+- c)these coding languages evolve over time 
 - **HTML** (builder- define all the contents)
 - **CSS** (artist-styling - positioning and colors)
 - **Javascript** (wizard-interactivity ex.autocomplete)
@@ -20,5 +20,8 @@ c) these coding languages evolve over time
 9. **HTML Elements**
 - **h1** means heading 1
 - **p** means paragraph
+![HTML Elements](file:///Users/3967573/Desktop/WechatIMG303.png)
+![HTML Elements 2](file:///Users/3967573/Desktop/WechatIMG306.png)
+![HTML Elements 3](file:///Users/3967573/Desktop/WechatIMG307.png)
 10. **indent** allows you to see which line belongs to which
 11. **back up** codes in my Github (upload file into the code section)
