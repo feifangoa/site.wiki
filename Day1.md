@@ -16,7 +16,7 @@ c)these coding languages evolve over time
 7. **Bracket**
 -make programming easier
 -allows us to make code
-8. **index.html** -default name for a home page
+8. **index.html** -default name for a home page (Save it in the WORK folder)
 9. **HTML Elements**
-**h1** means heading 1
-**p** means paragraph
+- **h1** means heading 1
+- **p** means paragraph
