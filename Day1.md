@@ -13,7 +13,7 @@ c)these coding languages evolve over time
 - **HTML** (builder- define all the contents)
 - **CSS** (artist-styling - positioning and colors)
 - **Javascript** (wizard-interactivity ex.autocomplete)
-7. **Bracket**
+7. **Brackets**
 -make programming easier
 -allows us to make code
 8. **index.html** -default name for a home page (Save it in the WORK folder)
