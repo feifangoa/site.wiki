@@ -6,7 +6,7 @@
 4. NEVER EVER put a **space** in a file or folder name
 5. Created a **work** folder on desktop - this is where my files go
 (two places for my work - on Github/folder on the desktop named WORK)
-6. **Three languages**
+6. **Three languages** (los tres amigos)
 a)=front end web development
 b)web browsers like chrome translate these code languages to visual webpages
 c)these coding languages evolve over time 
