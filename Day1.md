@@ -1,5 +1,18 @@
 # Day1 notes
-1. Gameof5 link:[https://gameof5.com/s.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro](https://gameof5.com/s.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro)
-2. Github account: feifangoa
+1. **Gameof5** link:[https://gameof5.com/s.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro](https://gameof5.com/s.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro)
+2. **Github** account: feifangoa
    Github email: gff0612@163.com
-3. Github repo and start wiki
+3. Github **repo** and start **wiki**
+4. NEVER EVER put a **space** in a file or folder name
+5. Created a **work** folder on desktop - this is where my files go
+(two places for my work - on Github/folder on the desktop named WORK)
+6. **Three languages**
+a)=front end web development
+b)web browsers like chrome translate these code languages to visual webpages
+c)these coding languages evolve over time 
+- **HTML** (builder- define all the contents)
+- **CSS** (artist-styling - positioning and colors)
+- **Javascript** (wizard-interactivity ex.autocomplete)
+7. **Bracket**
+-make programming easier
+-allows us to make code
