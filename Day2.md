@@ -1,3 +1,6 @@
 #Day2 summary
 
 1. review of day1, show and tell of wikis :)
+2. quiz time :)
+3. Image tag (<img src="">)
+src means source
