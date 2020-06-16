@@ -10,3 +10,6 @@ src means source
 * `href`hypertext reference
 * `_blank`new page
 * `br`to break the line
+6. some **CSS tags**!
+inline and internal styles
+* inline style ex. style="width:300px;padding:20px"
