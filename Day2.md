@@ -8,5 +8,5 @@ src means source
 5. some **new HTML tags**!
 * `a`tag defines a hyperlink, which is used to link from one page to another.
 * `href`hypertext reference
-* `_blank`-new page
-* `br`-to break the line
+* `_blank`new page
+* `br`to break the line
