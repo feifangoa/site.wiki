@@ -11,5 +11,10 @@ src means source
 * `_blank`new page
 * `br`to break the line
 6. some **CSS tags**!
-inline and internal styles
+inline/internal/externalstyles
 * inline style ex. style="width:300px; padding:20px" separate them with a ;
+* internal style
+defining a style and applying
+`div`means a space that appears on my webpage -an area/a section
+7. External CSS
+- if there is more than one-page then use an external file 
