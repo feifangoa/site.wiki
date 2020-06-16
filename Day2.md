@@ -13,7 +13,7 @@ src means source
 inline / internal / externalstyles
 * **inline style** : style property inside a tag
 - ex. style="width:300px; padding:20px"
-- _separate them with a ;_
+- separate them with a ;
 * **internal style**: is `style` with styles defined inside and then applied
 - `div`means a space that appears on my webpage -an area/a section
 * **css class** - manage elements on my webpage :D 
