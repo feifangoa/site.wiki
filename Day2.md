@@ -5,3 +5,8 @@
 3. **Image tag** `img src=""`
 src means source
 4. **debug** - investigate the problems using logic
+5. some new tags!
+* `a`tag defines a hyperlink, which is used to link from one page to another.
+* `href`hypertext reference
+* `_blank`-new page
+* `br`-to break the line
