@@ -4,3 +4,4 @@
 2. **quiz** time :)
 3. **Image tag** `img src=""`
 src means source
+4. **debug** - investigate the problems using logic
