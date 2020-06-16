@@ -18,3 +18,4 @@ defining a style and applying
 `div`means a space that appears on my webpage -an area/a section
 7. **External CSS**
 - if there is more than one-page then use an external file 
+8. go to google and search **w3schools** if I have a question and copy paste!
