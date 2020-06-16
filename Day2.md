@@ -12,4 +12,4 @@ src means source
 * `br`to break the line
 6. some **CSS tags**!
 inline and internal styles
-* inline style ex. style="width:300px;padding:20px"
+* inline style ex. style="width:300px; padding:20px" separate them with a ;
