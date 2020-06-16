@@ -16,5 +16,5 @@ inline/internal/externalstyles
 * internal style
 defining a style and applying
 `div`means a space that appears on my webpage -an area/a section
-7. External CSS
+7. **External CSS**
 - if there is more than one-page then use an external file 
