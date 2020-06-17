@@ -21,3 +21,5 @@
 5. Three identical files (**home & contact & about**) with different names 
 * save _index.html_ as _contact.html_ & _about.html_
 * take `class="active"`and move to the `href="contact.html"` (so user can know which page they're on)
+6. I uploaded my **new codes** :) and updated my lovely wiki 👍 
+7. Prepare for **quiz** next class 💯 
