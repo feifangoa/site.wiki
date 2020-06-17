@@ -1,7 +1,7 @@
 # Day3 Review
 
-1. wiki reviews! :)
-2. a quiz and review of css!! 
+1. **wiki** reviews! :)
+2. a **quiz** and review of css!! 
 - _Reminder:_
 * CSS within a HTML tag is called **inline**
 * CSS within a <style> tag inside an HTML file is called **internal**
