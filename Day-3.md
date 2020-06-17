@@ -12,10 +12,10 @@ _Reminder:_
 3. Make use of w3schools example to make a **cool navbar**
 * put them inside the `<body>`
 - ex. ` <a href="about.html">About</a>` 
-- DON'T PUT THE # BEFORE about.html
+- DON'T put the # before about.html
 4. **External CSS**
 * create a new file named mystyles.css
 - <link rel="stylesheet" href="mystyles.css">
 - `<link>` tag doesn't have an end tag just as `<img>`
-5. 3 identical files with different names 
+5. Three identical files with different names 
 * save as contact.html & about.html
