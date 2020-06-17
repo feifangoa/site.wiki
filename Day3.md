@@ -22,7 +22,7 @@
 - DON'T put the **#** before about.html
 4. **External CSS** 
 > use an external file when there are multiple pages! It will be much more efficient!! 👯 
-* create a new file named mystyles.css
+* create a new file named **mystyles.css**
 * back to the index.html replace the internal style with `<link rel="stylesheet" href="mystyles.css">`
 - `<link>` tag doesn't have an end tag just as `<img>`
 5. Three identical files (**home & contact & about**) with different names 
