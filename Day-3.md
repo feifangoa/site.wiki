@@ -17,3 +17,5 @@ _Reminder:_
 * create a new file named mystyles.css
 - <link rel="stylesheet" href="mystyles.css">
 - `<link>` tag doesn't have an end tag just as `<img>`
+5. 3 identical files with different names 
+* save as contact.html & about.html
