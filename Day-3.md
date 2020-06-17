@@ -13,7 +13,7 @@
 * Make use of **w3schools example** to make a cool navbar
 * add this in index.html and put them inside the `<body>`
 - ex. ` <a href="about.html">About</a>` 
-- DON'T put the # before about.html
+- DON'T put the **#** before about.html
 4. **External CSS** [much more efficient!!]
 * create a new file named mystyles.css
 * back to the index.html replace the internal style with `<link rel="stylesheet" href="mystyles.css">`
