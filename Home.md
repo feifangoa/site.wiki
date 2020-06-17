@@ -1,1 +1,5 @@
-Welcome to the site wiki!
+#  ¡HOLA! 
+
+***
+
+> Welcome to the phoenix's wiki! :)
