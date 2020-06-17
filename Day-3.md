@@ -15,7 +15,7 @@ _Reminder:_
 - DON'T put the # before about.html
 4. **External CSS**
 * create a new file named mystyles.css
-* <link rel="stylesheet" href="mystyles.css">
+* back to the index.html replace the internal style with `<link rel="stylesheet" href="mystyles.css">`
 - `<link>` tag doesn't have an end tag just as `<img>`
 5. Three identical files with different names 
 * save as contact.html & about.html
