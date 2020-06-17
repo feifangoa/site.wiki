@@ -9,8 +9,8 @@
 
 ***
 
-3. w3schools top nav - [https://www.w3schools.com/howto/howto_js_topnav.asp](https://www.w3schools.com/howto/howto_js_topnav.asp)
-**Make use of w3schools example to make a **cool navbar**
+3. **w3schools top nav** - [https://www.w3schools.com/howto/howto_js_topnav.asp](https://www.w3schools.com/howto/howto_js_topnav.asp)
+* Make use of **w3schools example** to make a cool navbar
 * add this in index.html and put them inside the `<body>`
 - ex. ` <a href="about.html">About</a>` 
 - DON'T put the # before about.html
