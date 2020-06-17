@@ -17,6 +17,6 @@
 * create a new file named mystyles.css
 * back to the index.html replace the internal style with `<link rel="stylesheet" href="mystyles.css">`
 - `<link>` tag doesn't have an end tag just as `<img>`
-5. Three identical files **[home & contact & about]**with different names 
+5. Three identical files **home & contact & about** with different names 
 * save _index.html_ as _contact.html_ & _about.html_
 * take `class="active"`and move to the `href="contact.html"` (so user can know which page they're on)
