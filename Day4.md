@@ -24,7 +24,7 @@
 - step **6**: YAYYY I replaced those links and images with those that are relevant to me!
 
 5. didn't make it to **GitHub pages** :(
-* and emmm I still have to figure out how to add cards (and sizing problem) to my contact page
+* and I still have to figure out how to add cards (and sizing problem) to my contact page
 * link here: [https://www.w3schools.com/howto/howto_css_cards.asp](https://www.w3schools.com/howto/howto_css_cards.asp)
 
 ***
