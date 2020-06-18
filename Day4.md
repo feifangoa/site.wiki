@@ -5,11 +5,10 @@
 * we put the internal CSS in the `<head>`
 
 2. focus on using **resources on w3schools** to make my website great :)
-> *sometimes copying&pasting may break my code? 
-- ! remove software defect or debug my code
+> *sometimes copying&pasting may break my code? ! humm then remove software defect or debug my code!
 
-- 
-3. customize **_index about and contact _** to three distinct pages 
+
+3. customize _**index.html, about.html and contact.html**_ to three distinct pages 
 * Q: define in CSS then how do I apply?
 * A: apply my container class to this division and put all my other stuff inside this division
 
