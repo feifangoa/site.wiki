@@ -1,4 +1,4 @@
-# Day3 Review
+# Day3 Summary
 
 1. **wiki** reviews! :)
 2. a **quiz** and review of css!! 
