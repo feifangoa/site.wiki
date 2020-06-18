@@ -2,10 +2,11 @@
 
 1. **wiki** check & **quiz** time 👍 
 * reminder:
-- we put the internal CSS in the `<head>`
+* we put the internal CSS in the `<head>`
 
 2. focus on using **resources on w3schools** to make my website great :)
-> *sometimes copying&pasting may break my code; remove software defect or debug my code
+> *sometimes copying&pasting may break my code?
+* remove software defect or debug my code
 
 3. customize **_index about and contact _** to three distinct pages 
 * Q: define in CSS then how do I apply?
