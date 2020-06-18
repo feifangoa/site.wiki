@@ -5,6 +5,7 @@
 * we put the internal CSS in the `<head>`
 
 2. focus on using **resources on w3schools** to make my website great :)
+* ex. [https://www.w3schools.com/howto/howto_css_cards.asp](https://www.w3schools.com/howto/howto_css_cards.asp)- adding cards to my _contact.html _ 
 > *sometimes copying&pasting may break my code? ! 
 > > humm then remove software defect or debug my code!
 
@@ -23,6 +24,8 @@
 - step 6: yay I replaced those links and images with those that are relevant to me!
 
 5. didn't make it to **GitHub pages** :(
+* and I still have to figure out how to add cards (and sizing problem) to my contact page
+* link here: [https://www.w3schools.com/howto/howto_css_cards.asp](https://www.w3schools.com/howto/howto_css_cards.asp)
 
 ***
 
