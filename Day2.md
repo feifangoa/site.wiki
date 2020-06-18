@@ -1,4 +1,4 @@
-# Day2 summary
+# Day2 Summary
 1. **review** of day1, show and tell of wikis :)
 2. **quiz** time :) and a review!
 3. **Image tag** `img src=""`
