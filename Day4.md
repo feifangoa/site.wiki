@@ -1,6 +1,6 @@
 # Day 4 Summary
 
-1. **wiki** check & **quiz** time 👍 
+1. **wikis** check & **quiz** time 👍 
 * Reminder(!)
 * we put the internal CSS in the `<head>`
 
