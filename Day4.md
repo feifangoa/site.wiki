@@ -5,14 +5,14 @@
 * we put the internal CSS in the `<head>`
 
 2. focus on using **resources on w3schools** to make my website great :)
-> *sometimes copying&pasting may break my code? ! humm then remove software defect or debug my code!
+> *sometimes copying&pasting may break my code? ! 
+> humm then remove software defect or debug my code!
 
 
 3. customize _**index.html, about.html and contact.html**_ to three distinct pages 
 * Q: define in CSS then how do I apply?
 * A: apply my container class to this division and put all my other stuff inside this division
 
-- 
 4. attempt to make my website **unique**
 - step 1 : making the nav bar with no margin
 - step 2 : put everything in the center; use `<align-content: center;>` and `<div class="container">`
@@ -22,7 +22,6 @@
 - step 5: `<background-color:#fdfbf9;>`- adding a background color to my website so it fits my GIFs better :D
 - step 6: yay I replaced those links and images with those that are relevant to me!
 
-- 
 5. didn't make it to **GitHub pages** :(
 
 ***
