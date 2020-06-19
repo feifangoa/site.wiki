@@ -5,23 +5,23 @@
 - What tag opens a link in a **new** browser tab?
 > `<a href="http://cnn.com" target="_blank">cnn</a>`
 
-2. **Enable my site** on the web - sharing it to the worlds!
+2. **Enable my site** on the web - sharing it with the worlds!
 > GitHub Pages is designed to host my project pages from a GitHub repository.
-* go to **setting**: 
-- rename if I want (make it short)
-- GitHub Pages- choose **master branch**
-- my site is ready to be published at [https://feifangoa.github.io/site/](https://feifangoa.github.io/site/):)
-- make sure all my codes are **updated**!! (I can make changes it in Github too)
+* step **1**: go to **setting**: 
+- step **2**: rename if I want (make it short)
+- step **3**: GitHub Pages- choose **master branch**
+- step **4**: my site is ready to be published at [https://feifangoa.github.io/site/](https://feifangoa.github.io/site/):)
+- step **5**: check & make sure all my codes are **finalized** and **updated**!! (I can make changes it in Github too)
 
 3. Continue making my website **unique and beautiful**
 - I successfully placed my **card** on the contact page (no sizing problem anymore!)
-- Add more or eliminate excess **spacing** `padding:xx`
+- added more or eliminated excess **spacing** `padding:xx`
 - added **footer** so the website looks complete 
 * ex. `<footer>`
         `<p><a href="mailto:phoenixgao612@gmail.com">By Phoenix</a></p>`
         
     `</footer>`
-- attempt to change the **font** `font-family: sans-serif;` (there is no Cambria)
+- attempted to change the **font** `font-family: sans-serif;` (there is no Cambria)
 - if I want to Specify the font for two paragraphs:
 * `p.a {font-family: "Times New Roman", Times, serif;} p.b {font-family: Arial, Helvetica, sans-serif;}`
 - I have 2 classes named "card" (?...)
