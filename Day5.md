@@ -6,8 +6,8 @@
 > `<a href="http://cnn.com" target="_blank">cnn</a>`
 
 2. Enable your site on the web - sharing it to the worlds!
-> GitHub Pages is designed to host my personal or project pages from a GitHub repository.
-* go to setting: 
+> GitHub Pages is designed to host my project pages from a GitHub repository.
+* go to **setting**: 
 - rename if you want (make it short)
 - GitHub Pages- choose master branch
-- my site is ready to be published at :)
+- my site is ready to be published at [https://feifangoa.github.io/site/](https://feifangoa.github.io/site/):)
