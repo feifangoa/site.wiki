@@ -1,4 +1,5 @@
 # Day 6 Summary:
+[a biiiit long]
 ### > Week of Javascript!!!!!! :D (interactivity - get user interaction 👍 )
 
 **1.** **websites show and tell**!
