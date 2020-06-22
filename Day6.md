@@ -1,4 +1,4 @@
-# Day 6 Summary:
+# Day 6 Summary
 ### > Week of Javascript!!!!!! :D (interactivity - get user interaction 👍 )
 
 
