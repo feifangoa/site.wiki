@@ -22,7 +22,7 @@
 - rule **5**: **floating-point number**: the one that has decimals; ex.`3.1415926`
 > both integers and floating-point numbers are required!
 - rule **6**: cannot do **division** without floating numbers; can do any kinds of math using `+,-,*,/`
-> > // **BEDMASS** - brackets/exponents/division/multiplication/addition/and/subtraction - these are **rules** for mathematics and they also work in Javascript!
+> > // **BEDMAS** - brackets/exponents/division/multiplication/addition/and/subtraction - these are **rules** for mathematics and they also work in Javascript!
 - rule **7**: can use **variable(!!)** and store the variable in a **symbolic name** then use it later! (_variables with strings to code and numbers_)
 - ex.
 - variable: 
