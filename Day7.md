@@ -1,7 +1,7 @@
 # Day 7 Summary
 Javascript - very popular language!! on a browser :)
 
-1.**Javascript review** and something **new**!
+**1**.**Javascript review** and something **new**!
 - Javascript only works in a browser within a HTML file within the `<script>` tag (while most programming languages stand alone）
 - Javascript is the programming language for the web!
 
@@ -48,7 +48,7 @@ if (x > 0) { // primary condition
 }
 ```
 
-2. Introduction to an **array**:
+**2**. Introduction to an **array**:
 - one variable with multiple parts (a length of three - three elements of the array)
 ```
 students= ['seb', 'phoenix','andrew']
@@ -60,18 +60,18 @@ seb
 
 
 ### 3. create a **user input search bar** (with a button)
-* step 1: `<input>` (no end tag)
-- step 2: `<input class="inputbox">`
-- step 3: **in CSS**
+* step **1**: `<input>` (no end tag)
+- step **2**: `<input class="inputbox">`
+- step **3**: **in CSS**
 ```
 .inputbox{
     margin:20px;
     float:right;
 } 
 ```
-- step 4: add _button_: `<button>submit</button>`
-- step 5: ` <button class="inputbox">submit</button>`
-- step 6: make it more beautiful!
+- step **4**: add _button_: `<button>submit</button>`
+- step **5**: ` <button class="inputbox">submit</button>`
+- step **6**: make it more beautiful!
 ```
 .inputbox{
     margin-top:20px;
@@ -79,8 +79,8 @@ seb
     float:right;
 }
 ```
-- step 7: give the user input a name **`<id="myinput">`** so that I can assess my value of my input using code
-- step 8: **`onclick=""`**
+- step **7**: give the user input a name **`<id="myinput">`** so that I can assess my value of my input using code
+- step **8**: **`onclick=""`**
 - (a.) alert is built in the javascript but we can also create **our own function**!
 - (b.) all code blocks have to go in curly brackets 
 
@@ -100,9 +100,9 @@ function myfunction(){
 - (5) one of them is called getelementbyid 
 - (6) go out and search the document that has the id and then it will be saved under "myinput"
 
-- step 9: for better **user experience**
+- step **9**: for better **user experience**
 `myinput.value="";` it **clears out** the input tag
-- step 10: replace the text "submit" with an **image** of 🔍 
+- step **10**: replace the text "submit" with an **image** of 🔍 
 
 
 ***
