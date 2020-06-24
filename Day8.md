@@ -18,7 +18,7 @@
 **2**. **Review:**
 - **array**: type of container variable- have many elements
 - **alert**: popup
-- `< >` this is for **HTML **
+- `< >` this is for **HTML**
 - All functions must have these character directly after their name: `( )`
 - **onclick**- when I click on it, it goes to script and try to find my function; does everything in the `{ }`
 - class="input box" (CSS)
