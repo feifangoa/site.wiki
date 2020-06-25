@@ -29,7 +29,6 @@
 
 **3**. **Loop** (in the console):
 - **for loop**: the most common type of loop; use when you already know how many times you want to loop through something.
-and while loop
 - **while loop**: simply run the same code over and over until the condition becomes false; use when we don’t know how many times we want to loop through a problem beforehand.
 * **three parts**: (to explain: use a counter that will either increment or decrement until a condition is met. Once the condition is met, the loop will stop.)
 - **1).** counter variable: named as `i` (i stands for iteration)
